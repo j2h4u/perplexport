@@ -32,7 +32,7 @@
   "license": "MIT",
   "dependencies": {
     "commander": "^15.0.0",
-    "puppeteer": "^25.1.0",
+    "puppeteer": "^26.3.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2"
   },
